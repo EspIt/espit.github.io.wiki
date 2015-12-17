@@ -2,6 +2,7 @@
 |-------------------------------------------------------|:------:|--------------|-----------|
 | ESP 8266 module (ESP-12F) for wifi and code execution |    x   |              |           |
 | USB Serial bridge for debugging and Firmware Upload   |    ✓   |              |           |
+| MicroSD-Slot for file and code Storage                |    x   |              |           |
 | Broad input Voltage (USB / LiPo / 5V - 12V)           |    x   |              |           |
 | 3 Pushbuttons                                         |    x   |              |           |
 | 2 Leds                                                |    x   |              |           |
