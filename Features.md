@@ -6,7 +6,7 @@
 | Broad input Voltage (USB / LiPo / 5V - 12V)           |    x   |              |           |     |
 | 3 Pushbuttons                                         |    x   |              |           |     |
 | 2 Leds                                                |    x   |              |           |     |
-| 96 * 128 pixel monochrome display                     |    x   |              |           |     |
+| 96 * 128 pixel monochrome display                     |    ✓   |              |           |     |
 | 5bit Pwm audio out                                    |    x   |              |           |     |
 | 3 Mosfet power channels                               |    x   |              |           |     |
 | GPIO                                                  |    x   |              |           |     |
